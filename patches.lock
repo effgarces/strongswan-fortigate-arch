@@ -8,7 +8,7 @@
 # this repo's build logic or the pinned patches change but Arch's version
 # does not, so a new release is produced.
 PATCH_REPO=effgarces/strongswan-pkg-build
-PATCH_COMMIT=580192d321065a9628779ce77962cfd8851c2d73
+PATCH_COMMIT=740f5fa2a3511257e16506a209bb19a647cba4df
 PATCH_REV=1
 
 # name  sha512   (listed in the order they are applied -- order matters)
