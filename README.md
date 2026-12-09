@@ -2,11 +2,12 @@
 
 Automatically builds Arch Linux's current `strongswan` package with the
 FortiGate/FortiClient compatibility patches from
+[effgarces/strongswan-deb-build](https://github.com/effgarces/strongswan-pkg-build), originally from 
 [Noneawe/strongswan-deb-build](https://github.com/Noneawe/strongswan-deb-build),
 so a standard strongSwan can log in to a FortiGate IKEv2 gateway that uses
 EAP-MSCHAPv2 plus an email/token second factor (EAP-GTC).
 
-Every Monday a GitHub Actions workflow checks which strongswan version Arch
+Every six hours a GitHub Actions workflow checks which strongswan version Arch
 ships. If there is no release for it yet, it builds the package in an Arch
 container and publishes it as a GitHub **Release** (package, `PKGBUILD`,
 patches, checksums). If a patch stops applying, the build fails and the
